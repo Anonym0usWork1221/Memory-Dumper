@@ -17,9 +17,7 @@ Elf-Fix-Memory-Dumper
 
 If you find any bug or not working functions you can contact me. 
 
- *  Author : Abdul Moez
  *  Version : 0.2
- *  Study  : UnderGraduate in GCU Lahore, Pakistan
  *  Repo  : (https://github.com/Anonym0usWork1221/Memory-Dumper)
  
  MIT License
